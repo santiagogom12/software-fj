@@ -1,0 +1,84 @@
+2026-11-30 03:20:41,420 | INFO     | ===== INICIO DE LA SIMULACIÓN =====
+2026-11-30 03:20:41,420 | INFO     | Cliente registrado: Cliente[C001] Ana Gómez | ana@correo.com | Tel: 3105551234
+2026-11-30 03:20:41,420 | ERROR    | registrar_cliente -> ClienteInvalidoError: Correo inválido: 'pedro-correo'
+2026-11-30 03:20:41,420 | INFO     | Cliente registrado: Cliente[C003] Luis Pérez | luis@correo.com | Tel: 3201234567
+2026-11-30 03:20:41,420 | ERROR    | registrar_cliente -> ClienteInvalidoError: Teléfono inválido: '12ab' (7 a 10 dígitos)
+2026-11-30 03:20:41,420 | ERROR    | registrar_cliente -> ParametroFaltanteError: El nombre del cliente es obligatorio.
+2026-11-30 03:20:41,420 | INFO     | Servicio creado: Sala 'Sala Innovación' (cap. 10) - $50,000/h
+2026-11-30 03:20:41,420 | ERROR    | crear_servicio(ReservaSala) -> ServicioInvalidoError: Capacidad inválida: -5
+2026-11-30 03:20:41,420 | INFO     | Servicio creado: Equipo 'Video Beam' - $15,000/h + depósito $50,000
+2026-11-30 03:20:41,420 | INFO     | Servicio creado: Asesoría 'Asesoría en Python' nivel senior - $80,000/h
+2026-11-30 03:20:41,420 | ERROR    | crear_servicio(Asesoria) -> ServicioInvalidoError: Nivel inválido: 'maestro' ['junior', 'senior', 'experto']
+2026-11-30 03:20:41,420 | INFO     | Reserva creada: Reserva[R001] Ana Gómez -> Sala Innovación | 3h | PENDIENTE | Total: N/A
+2026-11-30 03:20:41,420 | INFO     | Reserva R001 CONFIRMADA
+2026-11-30 03:20:41,420 | INFO     | Reserva R001 PROCESADA. Total: $160,650.00
+2026-11-30 03:20:41,420 | INFO     | Fin del intento de procesamiento de la reserva R001
+2026-11-30 03:20:41,420 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R002: 'Video Beam' no está disponible. | causa: ServicioNoDisponibleError("'Video Beam' no está disponible.")
+2026-11-30 03:20:41,420 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R003: Duración inválida: 0 | causa: ServicioInvalidoError('Duración inválida: 0')
+2026-11-30 03:20:41,420 | INFO     | Reserva creada: Reserva[R004] Luis Pérez -> Video Beam | 24h | PENDIENTE | Total: N/A
+2026-11-30 03:20:41,420 | INFO     | Fin del intento de procesamiento de la reserva R004
+2026-11-30 03:20:41,420 | ERROR    | procesar -> OperacionNoPermitidaError: Solo se procesan reservas CONFIRMADAS (actual: PENDIENTE).
+2026-11-30 03:20:41,420 | INFO     | Reserva R004 CANCELADA
+2026-11-30 03:20:41,420 | ERROR    | confirmar -> OperacionNoPermitidaError: No se puede confirmar una reserva CANCELADA.
+2026-11-30 03:20:41,420 | INFO     | Reserva creada: Reserva[R005] Ana Gómez -> Asesoría en Python | 2h | PENDIENTE | Total: N/A
+2026-11-30 03:20:41,420 | INFO     | Reserva R005 CONFIRMADA
+2026-11-30 03:20:41,420 | INFO     | Fin del intento de procesamiento de la reserva R005
+2026-11-30 03:20:41,420 | ERROR    | procesar -> CalculoInconsistenteError: Descuento fuera de rango (0-1): 1.5
+2026-11-30 03:20:41,420 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R006: cliente debe ser una instancia de Cliente | causa: TypeError('cliente debe ser una instancia de Cliente')
+2026-11-30 03:20:41,420 | INFO     | ===== FIN DE LA SIMULACIÓN =====
+2026-11-29 22:45:58,643 | INFO     | ===== INICIO DE LA SIMULACIÓN =====
+2026-11-29 22:45:58,645 | INFO     | Cliente registrado: Cliente[C001] Ana Gómez | ana@correo.com | Tel: 3105551234
+2026-11-29 22:45:58,645 | ERROR    | registrar_cliente -> ClienteInvalidoError: Correo inválido: 'pedro-correo'
+2026-11-29 22:45:58,646 | INFO     | Cliente registrado: Cliente[C003] Luis Pérez | luis@correo.com | Tel: 3201234567
+2026-11-29 22:45:58,646 | ERROR    | registrar_cliente -> ClienteInvalidoError: Teléfono inválido: '12ab' (7 a 10 dígitos)
+2026-11-29 22:45:58,646 | ERROR    | registrar_cliente -> ParametroFaltanteError: El nombre del cliente es obligatorio.
+2026-11-29 22:45:58,646 | INFO     | Servicio creado: Sala 'Sala Innovación' (cap. 10) - $50,000/h
+2026-11-29 22:45:58,646 | ERROR    | crear_servicio(ReservaSala) -> ServicioInvalidoError: Capacidad inválida: -5
+2026-11-29 22:45:58,647 | INFO     | Servicio creado: Equipo 'Video Beam' - $15,000/h + depósito $50,000
+2026-11-29 22:45:58,647 | INFO     | Servicio creado: Asesoría 'Asesoría en Python' nivel senior - $80,000/h
+2026-11-29 22:45:58,647 | ERROR    | crear_servicio(Asesoria) -> ServicioInvalidoError: Nivel inválido: 'maestro' ['junior', 'senior', 'experto']
+2026-11-29 22:45:58,647 | INFO     | Reserva creada: Reserva[R001] Ana Gómez -> Sala Innovación | 3h | PENDIENTE | Total: N/A
+2026-11-29 22:45:58,647 | INFO     | Reserva R001 CONFIRMADA
+2026-11-29 22:45:58,647 | INFO     | Reserva R001 PROCESADA. Total: $160,650.00
+2026-11-29 22:45:58,647 | INFO     | Fin del intento de procesamiento de la reserva R001
+2026-11-29 22:45:58,648 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R002: 'Video Beam' no está disponible. | causa: ServicioNoDisponibleError("'Video Beam' no está disponible.")
+2026-11-29 22:45:58,648 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R003: Duración inválida: 0 | causa: ServicioInvalidoError('Duración inválida: 0')
+2026-11-29 22:45:58,648 | INFO     | Reserva creada: Reserva[R004] Luis Pérez -> Video Beam | 24h | PENDIENTE | Total: N/A
+2026-11-29 22:45:58,648 | INFO     | Fin del intento de procesamiento de la reserva R004
+2026-11-29 22:45:58,649 | ERROR    | procesar -> OperacionNoPermitidaError: Solo se procesan reservas CONFIRMADAS (actual: PENDIENTE).
+2026-11-29 22:45:58,649 | INFO     | Reserva R004 CANCELADA
+2026-11-29 22:45:58,649 | ERROR    | confirmar -> OperacionNoPermitidaError: No se puede confirmar una reserva CANCELADA.
+2026-11-29 22:45:58,649 | INFO     | Reserva creada: Reserva[R005] Ana Gómez -> Asesoría en Python | 2h | PENDIENTE | Total: N/A
+2026-11-29 22:45:58,649 | INFO     | Reserva R005 CONFIRMADA
+2026-11-29 22:45:58,649 | INFO     | Fin del intento de procesamiento de la reserva R005
+2026-11-29 22:45:58,649 | ERROR    | procesar -> CalculoInconsistenteError: Descuento fuera de rango (0-1): 1.5
+2026-11-29 22:45:58,649 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R006: cliente debe ser una instancia de Cliente | causa: TypeError('cliente debe ser una instancia de Cliente')
+2026-11-29 22:45:58,650 | INFO     | ===== FIN DE LA SIMULACIÓN =====
+2026-11-29 22:46:07,082 | INFO     | ===== INICIO DE LA SIMULACIÓN =====
+2026-11-29 22:46:07,082 | INFO     | Cliente registrado: Cliente[C001] Ana Gómez | ana@correo.com | Tel: 3105551234
+2026-11-29 22:46:07,082 | ERROR    | registrar_cliente -> ClienteInvalidoError: Correo inválido: 'pedro-correo'
+2026-11-29 22:46:07,083 | INFO     | Cliente registrado: Cliente[C003] Luis Pérez | luis@correo.com | Tel: 3201234567
+2026-11-29 22:46:07,083 | ERROR    | registrar_cliente -> ClienteInvalidoError: Teléfono inválido: '12ab' (7 a 10 dígitos)
+2026-11-29 22:46:07,083 | ERROR    | registrar_cliente -> ParametroFaltanteError: El nombre del cliente es obligatorio.
+2026-11-29 22:46:07,083 | INFO     | Servicio creado: Sala 'Sala Innovación' (cap. 10) - $50,000/h
+2026-11-29 22:46:07,083 | ERROR    | crear_servicio(ReservaSala) -> ServicioInvalidoError: Capacidad inválida: -5
+2026-11-29 22:46:07,084 | INFO     | Servicio creado: Equipo 'Video Beam' - $15,000/h + depósito $50,000
+2026-11-29 22:46:07,084 | INFO     | Servicio creado: Asesoría 'Asesoría en Python' nivel senior - $80,000/h
+2026-11-29 22:46:07,084 | ERROR    | crear_servicio(Asesoria) -> ServicioInvalidoError: Nivel inválido: 'maestro' ['junior', 'senior', 'experto']
+2026-11-29 22:46:07,084 | INFO     | Reserva creada: Reserva[R001] Ana Gómez -> Sala Innovación | 3h | PENDIENTE | Total: N/A
+2026-11-29 22:46:07,084 | INFO     | Reserva R001 CONFIRMADA
+2026-11-29 22:46:07,084 | INFO     | Reserva R001 PROCESADA. Total: $160,650.00
+2026-11-29 22:46:07,084 | INFO     | Fin del intento de procesamiento de la reserva R001
+2026-11-29 22:46:07,084 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R002: 'Video Beam' no está disponible. | causa: ServicioNoDisponibleError("'Video Beam' no está disponible.")
+2026-11-29 22:46:07,085 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R003: Duración inválida: 0 | causa: ServicioInvalidoError('Duración inválida: 0')
+2026-11-29 22:46:07,085 | INFO     | Reserva creada: Reserva[R004] Luis Pérez -> Video Beam | 24h | PENDIENTE | Total: N/A
+2026-11-29 22:46:07,085 | INFO     | Fin del intento de procesamiento de la reserva R004
+2026-11-29 22:46:07,085 | ERROR    | procesar -> OperacionNoPermitidaError: Solo se procesan reservas CONFIRMADAS (actual: PENDIENTE).
+2026-11-29 22:46:07,085 | INFO     | Reserva R004 CANCELADA
+2026-11-29 22:46:07,085 | ERROR    | confirmar -> OperacionNoPermitidaError: No se puede confirmar una reserva CANCELADA.
+2026-11-29 22:46:07,085 | INFO     | Reserva creada: Reserva[R005] Ana Gómez -> Asesoría en Python | 2h | PENDIENTE | Total: N/A
+2026-11-29 22:46:07,086 | INFO     | Reserva R005 CONFIRMADA
+2026-11-29 22:46:07,086 | INFO     | Fin del intento de procesamiento de la reserva R005
+2026-11-29 22:46:07,086 | ERROR    | procesar -> CalculoInconsistenteError: Descuento fuera de rango (0-1): 1.5
+2026-11-29 22:46:07,086 | ERROR    | crear_reserva -> ReservaInvalidaError: No se pudo crear la reserva R006: cliente debe ser una instancia de Cliente | causa: TypeError('cliente debe ser una instancia de Cliente')
+2026-11-29 22:46:07,086 | INFO     | ===== FIN DE LA SIMULACIÓN =====
